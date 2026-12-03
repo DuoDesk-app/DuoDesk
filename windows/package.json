@@ -1,0 +1,35 @@
+{
+  "name": "macshare-win",
+  "productName": "DuoDesk",
+  "version": "2.5.0",
+  "description": "DuoDesk for Windows: pair with a Mac, view its screen, share mouse, keyboard and clipboard.",
+  "license": "GPL-3.0",
+  "author": "0xCodez (https://github.com/0xCodez)",
+  "homepage": "https://github.com/0xCodez/DuoDesk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0xCodez/DuoDesk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/0xCodez/DuoDesk/issues"
+  },
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test:monitor": "electron . --test-monitor",
+    "build:helper": "..\\windows-helper\\build.cmd",
+    "fetch-adb": "node scripts/fetch-adb.js",
+    "dist": "node installer/build.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^38.0.0",
+    "electron-builder": "26.0.12"
+  },
+  "allowScripts": {
+    "electron@38.8.6": true
+  }
+}
